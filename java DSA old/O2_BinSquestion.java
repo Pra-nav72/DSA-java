@@ -1,5 +1,4 @@
 
-
 // CEILING
 // find the smallest element in an array greater than or equal to target element.
 

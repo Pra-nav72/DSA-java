@@ -1,3 +1,4 @@
+package Arrays;
 //return the minimum value of the array
 
 //already assuming array[0] is minimum. if any other value is smaller than array[0]
